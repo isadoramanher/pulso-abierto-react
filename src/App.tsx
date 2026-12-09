@@ -6,10 +6,9 @@ import {
   Routes,
   useParams,
 } from 'react-router-dom'
-import { formatPrice } from './utils/formatPrice'
-import { CryptoList } from './components/CryptoList'
 import { OperationStatus } from './components/OperationStatus'
 import { SearchControls, type SearchCriteria } from './components/SearchControls'
+import { CryptoList } from './components/CryptoList'
 import { fetchCryptoPrices, type Prices } from './services/cryptoService'
 import { useFavoritesStore } from './store/favoritesStore'
 import type { Crypto } from './types'
