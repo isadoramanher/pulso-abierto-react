@@ -35,3 +35,11 @@ See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rule
 - **Problema identificado:** el formateo del precio con `Intl.NumberFormat` estaba repetido en `CryptoCard.tsx`.
 - **Cambio realizado:** se creó `src/utils/formatPrice.ts` con una única función `formatPrice` y se usa desde `CryptoCard.tsx`.
 - **Comprobación:** ejecuté `npm run build`, `npm run test` y `npm run preview`; la aplicación carga y los precios se muestran igual que antes, sin errores.
+## Verificación final
+
+- **Fecha de verificación:** 8 de diciembre de 2026
+- **Pruebas ejecutadas:** `npm.cmd run test` — sin fallos
+- **Build generado correctamente:** `npm.cmd run build` — sin errores
+- **Preview comprobado:** la aplicación carga, se consultan los precios y funciona la navegación
+- **Despliegue realizado:** Vercel en estado Ready
+- **URL publicada:** https://pulso-abierto-react-2ajaxrqun-isadora-9efe.vercel.app
